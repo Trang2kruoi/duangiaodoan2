@@ -1,0 +1,452 @@
+[
+    {
+        "Name": "Access Switch Cisco Catalyst 2960 Poe",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/access-switch-cisco-catalyst-2960-poe.jpg"
+    },
+    {
+        "Name": "Access Switch Cisco Catalyst 2960 Poe",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/access-switch-cisco-catalyst-2960-poe.png"
+    },
+    {
+        "Name": "Ban Phim Akko 3098b",
+        "Cat": 12,
+        "Brand": 14,
+        "Img": "images\/products\/ban-phim-akko-3098b.jpg"
+    },
+    {
+        "Name": "Ban Phim Akko 3098b",
+        "Cat": 12,
+        "Brand": 14,
+        "Img": "images\/products\/ban-phim-akko-3098b.png"
+    },
+    {
+        "Name": "Ban Phim Co Khong Day Logitech Mx Mechanical",
+        "Cat": 12,
+        "Brand": 14,
+        "Img": "images\/products\/ban-phim-co-khong-day-logitech-mx-mechanical.jpg"
+    },
+    {
+        "Name": "Ban Phim Co Khong Day Logitech Mx Mechanical",
+        "Cat": 12,
+        "Brand": 14,
+        "Img": "images\/products\/ban-phim-co-khong-day-logitech-mx-mechanical.png"
+    },
+    {
+        "Name": "Ban Phim Keychron Q1",
+        "Cat": 12,
+        "Brand": 14,
+        "Img": "images\/products\/ban-phim-keychron-q1.jpg"
+    },
+    {
+        "Name": "Bo Luu Dien Ups Apc Smart 2200va",
+        "Cat": 11,
+        "Brand": 4,
+        "Img": "images\/products\/bo-luu-dien-ups-apc-smart-2200va.jpg"
+    },
+    {
+        "Name": "Bo Luu Dien Ups Apc Smart 2200va",
+        "Cat": 11,
+        "Brand": 4,
+        "Img": "images\/products\/bo-luu-dien-ups-apc-smart-2200va.png"
+    },
+    {
+        "Name": "Camera Ai Nhan Dien Khuon Mat Dahua",
+        "Cat": 13,
+        "Brand": 12,
+        "Img": "images\/products\/camera-ai-nhan-dien-khuon-mat-dahua.png"
+    },
+    {
+        "Name": "Camera Ai Nhan Dien Khuon Mat Dahua",
+        "Cat": 13,
+        "Brand": 12,
+        "Img": "images\/products\/camera-ai-nhan-dien-khuon-mat-dahua_burned.png"
+    },
+    {
+        "Name": "Camera Dahua 2mp Full Color",
+        "Cat": 13,
+        "Brand": 12,
+        "Img": "images\/products\/camera-dahua-2mp-full-color.png"
+    },
+    {
+        "Name": "Camera Dahua 2mp Full Color",
+        "Cat": 13,
+        "Brand": 12,
+        "Img": "images\/products\/camera-dahua-2mp-full-color_burned.png"
+    },
+    {
+        "Name": "Camera Giam Sat Ip Hikvision 4mp",
+        "Cat": 13,
+        "Brand": 12,
+        "Img": "images\/products\/camera-giam-sat-ip-hikvision-4mp.jpg"
+    },
+    {
+        "Name": "Combo Nang Cap Server",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/combo-nang-cap-server.png"
+    },
+    {
+        "Name": "Core Switch Cisco Catalyst 3850",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/core-switch-cisco-catalyst-3850.jpg"
+    },
+    {
+        "Name": "Core Switch Cisco Catalyst 3850",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/core-switch-cisco-catalyst-3850.png"
+    },
+    {
+        "Name": "Firewall Cisco Asa 5506 X",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-cisco-asa-5506-x.png"
+    },
+    {
+        "Name": "Firewall Cisco Asa 5506 X",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-cisco-asa-5506-x_burned.png"
+    },
+    {
+        "Name": "Firewall Cisco Firepower 1010",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-cisco-firepower-1010.png"
+    },
+    {
+        "Name": "Firewall Cisco Firepower 1010",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-cisco-firepower-1010_burned.png"
+    },
+    {
+        "Name": "Firewall Fortigate 200f",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-fortigate-200f.png"
+    },
+    {
+        "Name": "Firewall Fortigate 200f",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-fortigate-200f_burned.png"
+    },
+    {
+        "Name": "Firewall Fortigate 40f",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-fortigate-40f.png"
+    },
+    {
+        "Name": "Firewall Fortigate 40f",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-fortigate-40f_burned.png"
+    },
+    {
+        "Name": "Firewall Fortigate 80f",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-fortigate-80f.png"
+    },
+    {
+        "Name": "Firewall Fortigate 80f",
+        "Cat": 9,
+        "Brand": 2,
+        "Img": "images\/products\/firewall-fortigate-80f_burned.png"
+    },
+    {
+        "Name": "Hero Server R750",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/hero-server-r750.png"
+    },
+    {
+        "Name": "Mini Pc Intel Nuc 11",
+        "Cat": 11,
+        "Brand": 4,
+        "Img": "images\/products\/mini-pc-intel-nuc-11.png"
+    },
+    {
+        "Name": "Mini Pc Intel Nuc 11",
+        "Cat": 11,
+        "Brand": 4,
+        "Img": "images\/products\/mini-pc-intel-nuc-11_burned.png"
+    },
+    {
+        "Name": "Module Quang Aruba 10g Sfp Lc Sr",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-aruba-10g-sfp-lc-sr.png"
+    },
+    {
+        "Name": "Module Quang Aruba 10g Sfp Lc Sr",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-aruba-10g-sfp-lc-sr_burned.png"
+    },
+    {
+        "Name": "Module Quang Aruba 1g Sfp Lc Sx",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-aruba-1g-sfp-lc-sx.png"
+    },
+    {
+        "Name": "Module Quang Aruba 1g Sfp Lc Sx",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-aruba-1g-sfp-lc-sx_burned.png"
+    },
+    {
+        "Name": "Module Quang Cisco Glc T 1000base T",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-cisco-glc-t-1000base-t.png"
+    },
+    {
+        "Name": "Module Quang Cisco Glc T 1000base T",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-cisco-glc-t-1000base-t_burned.png"
+    },
+    {
+        "Name": "Module Quang Cisco Sfp 10g Lr",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-cisco-sfp-10g-lr.png"
+    },
+    {
+        "Name": "Module Quang Cisco Sfp 10g Lr",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-cisco-sfp-10g-lr_burned.png"
+    },
+    {
+        "Name": "Module Quang Cisco Sfp 10g Sr",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-cisco-sfp-10g-sr.png"
+    },
+    {
+        "Name": "Module Quang Cisco Sfp 10g Sr",
+        "Cat": 10,
+        "Brand": 3,
+        "Img": "images\/products\/module-quang-cisco-sfp-10g-sr_burned.png"
+    },
+    {
+        "Name": "Pc Dell Optiplex 3000 Micro",
+        "Cat": 11,
+        "Brand": 4,
+        "Img": "images\/products\/pc-dell-optiplex-3000-micro.png"
+    },
+    {
+        "Name": "Router Chuyen Dung Mikrotik Ccr1009",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-chuyen-dung-mikrotik-ccr1009.png"
+    },
+    {
+        "Name": "Router Cisco Isr 1100",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-cisco-isr-1100.png"
+    },
+    {
+        "Name": "Router Cisco Isr 1100",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-cisco-isr-1100_burned.png"
+    },
+    {
+        "Name": "Router Cisco Isr 4331",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-cisco-isr-4331.png"
+    },
+    {
+        "Name": "Router Cisco Isr 4331",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-cisco-isr-4331_burned.png"
+    },
+    {
+        "Name": "Router Draytek Vigor 2927",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-draytek-vigor-2927.png"
+    },
+    {
+        "Name": "Router Draytek Vigor 2927",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-draytek-vigor-2927_burned.png"
+    },
+    {
+        "Name": "Router Draytek Vigor 3910",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-draytek-vigor-3910.png"
+    },
+    {
+        "Name": "Router Draytek Vigor 3910",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-draytek-vigor-3910_burned.png"
+    },
+    {
+        "Name": "Router Mikrotik Ccr2004",
+        "Cat": 7,
+        "Brand": 3,
+        "Img": "images\/products\/router-mikrotik-ccr2004.png"
+    },
+    {
+        "Name": "Server Dell Poweredge R450",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-dell-poweredge-r450.png"
+    },
+    {
+        "Name": "Server Dell Poweredge R450",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-dell-poweredge-r450_burned.png"
+    },
+    {
+        "Name": "Server Dell Poweredge R650",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-dell-poweredge-r650.png"
+    },
+    {
+        "Name": "Server Dell Poweredge R650",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-dell-poweredge-r650_burned.png"
+    },
+    {
+        "Name": "Server Dell Poweredge T150",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-dell-poweredge-t150.png"
+    },
+    {
+        "Name": "Server Dell Poweredge T150",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-dell-poweredge-t150_burned.png"
+    },
+    {
+        "Name": "Server Hpe Proliant Dl360 Gen10",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-hpe-proliant-dl360-gen10.png"
+    },
+    {
+        "Name": "Server Hpe Proliant Dl360 Gen10",
+        "Cat": 2,
+        "Brand": 4,
+        "Img": "images\/products\/server-hpe-proliant-dl360-gen10_burned.png"
+    },
+    {
+        "Name": "Switch Aruba 2530 24g",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/switch-aruba-2530-24g.png"
+    },
+    {
+        "Name": "Switch Aruba 2530 24g",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/switch-aruba-2530-24g_burned.png"
+    },
+    {
+        "Name": "Switch Aruba 2930f 48g Poe",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/switch-aruba-2930f-48g-poe.png"
+    },
+    {
+        "Name": "Switch Aruba 2930f 48g Poe",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/switch-aruba-2930f-48g-poe_burned.png"
+    },
+    {
+        "Name": "Switch Aruba Cx 6200f 48g Class 4 Poe 4sfp 370w",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/switch-aruba-cx-6200f-48g-class-4-poe-4sfp-370w_burned.png"
+    },
+    {
+        "Name": "Switch Cisco Catalyst 9200l 24 Port",
+        "Cat": 6,
+        "Brand": 3,
+        "Img": "images\/products\/switch-cisco-catalyst-9200l-24-port.png"
+    },
+    {
+        "Name": "Wifi Aruba Ap 535",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-aruba-ap-535.png"
+    },
+    {
+        "Name": "Wifi Aruba Ap 535",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-aruba-ap-535_burned.png"
+    },
+    {
+        "Name": "Wifi Cisco Catalyst 9115ax",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-cisco-catalyst-9115ax.png"
+    },
+    {
+        "Name": "Wifi Cisco Catalyst 9115ax",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-cisco-catalyst-9115ax_burned.png"
+    },
+    {
+        "Name": "Wifi Cisco Meraki Mr44",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-cisco-meraki-mr44.png"
+    },
+    {
+        "Name": "Wifi Cisco Meraki Mr44",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-cisco-meraki-mr44_burned.png"
+    },
+    {
+        "Name": "Wifi Ruckus R510",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-ruckus-r510.png"
+    },
+    {
+        "Name": "Wifi Ruckus R510",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-ruckus-r510_burned.png"
+    },
+    {
+        "Name": "Wifi Ubiquiti Unifi Ac Pro",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-ubiquiti-unifi-ac-pro.png"
+    },
+    {
+        "Name": "Wifi Ubiquiti Unifi Ac Pro",
+        "Cat": 8,
+        "Brand": 3,
+        "Img": "images\/products\/wifi-ubiquiti-unifi-ac-pro_burned.png"
+    }
+]

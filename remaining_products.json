@@ -1,0 +1,258 @@
+[
+    {
+        "Name": "Switch Fortinet FortiSwitch 148F",
+        "SKU": "MEEVLZWD"
+    },
+    {
+        "Name": "Switch Juniper EX2300 48 Port",
+        "SKU": "LRVNVTMR"
+    },
+    {
+        "Name": "Switch HPE Aruba 2930F",
+        "SKU": "TVWDUXGB"
+    },
+    {
+        "Name": "Switch MikroTik CRS326-24G-2S+RM",
+        "SKU": "KHJOLJNP"
+    },
+    {
+        "Name": "Switch Dell Networking N3024",
+        "SKU": "SQRWGMG3"
+    },
+    {
+        "Name": "Switch Ubiquiti EdgeSwitch 24",
+        "SKU": "8NEYMJ5Z"
+    },
+    {
+        "Name": "Switch Ruijie Reyee RG-NBS3100",
+        "SKU": "H4OWOCFO"
+    },
+    {
+        "Name": "Wi-Fi Cisco Meraki MR46",
+        "SKU": "TKVOLJNJ"
+    },
+    {
+        "Name": "Wi-Fi Fortinet FortiAP 231F",
+        "SKU": "ADKPTVA5"
+    },
+    {
+        "Name": "Wi-Fi Juniper Mist AP43",
+        "SKU": "SJMD9BJX"
+    },
+    {
+        "Name": "Wi-Fi Ruckus R650",
+        "SKU": "75HNBXB5"
+    },
+    {
+        "Name": "Wi-Fi TP-Link Omada EAP660",
+        "SKU": "DZAAF3P8"
+    },
+    {
+        "Name": "Wi-Fi Grandstream GWN7660",
+        "SKU": "SAXJ5SKN"
+    },
+    {
+        "Name": "Wi-Fi Zyxel NWA210AX",
+        "SKU": "PIZ2JEVN"
+    },
+    {
+        "Name": "Router Cisco ISR 4331",
+        "SKU": "BEYGA0ZE"
+    },
+    {
+        "Name": "Router DrayTek Vigor2927",
+        "SKU": "APYWVINO"
+    },
+    {
+        "Name": "Router Ubiquiti EdgeRouter 4",
+        "SKU": "KPMXLGFZ"
+    },
+    {
+        "Name": "Router Juniper SRX300",
+        "SKU": "MKXFBMHT"
+    },
+    {
+        "Name": "Router Fortinet FortiGate 40F (Router Mode)",
+        "SKU": "ZQCVR4IS"
+    },
+    {
+        "Name": "Router TP-Link ER605",
+        "SKU": "QDOM5HSI"
+    },
+    {
+        "Name": "Router Ruijie RG-EG210G-E",
+        "SKU": "NUX1FOOM"
+    },
+    {
+        "Name": "Router Peplink Balance 20X",
+        "SKU": "WSHABX9S"
+    },
+    {
+        "Name": "Firewall Cisco Firepower 1010",
+        "SKU": "JW9K2BBI"
+    },
+    {
+        "Name": "Firewall Palo Alto PA-400",
+        "SKU": "SROJDHOA"
+    },
+    {
+        "Name": "Firewall Sophos XGS 116",
+        "SKU": "BPP5OGOX"
+    },
+    {
+        "Name": "Firewall Check Point Quantum Spark",
+        "SKU": "61IXTXTZ"
+    },
+    {
+        "Name": "Firewall WatchGuard Firebox T40",
+        "SKU": "WEJV84KX"
+    },
+    {
+        "Name": "Firewall Barracuda CloudGen",
+        "SKU": "OLR8QT5M"
+    },
+    {
+        "Name": "Firewall Juniper SRX340",
+        "SKU": "C8F1Q69X"
+    },
+    {
+        "Name": "Module Quang Cisco SFP-10G-SR",
+        "SKU": "XBWJAEHQ"
+    },
+    {
+        "Name": "Module Quang Cisco GLC-SX-MMD",
+        "SKU": "CV4UERXN"
+    },
+    {
+        "Name": "Module Quang Fortinet FN-TRAN-SFP+SR",
+        "SKU": "D4S17A4R"
+    },
+    {
+        "Name": "Module Quang HPE Aruba 10G SFP+",
+        "SKU": "HA5IPJAD"
+    },
+    {
+        "Name": "Module Quang MikroTik S+85DLC03D",
+        "SKU": "6PMLPESO"
+    },
+    {
+        "Name": "Module Quang Ubiquiti UACC-OM-MM-10G",
+        "SKU": "BSKLU4QW"
+    },
+    {
+        "Name": "Module Quang Juniper EX-SFP-10GE-SR",
+        "SKU": "LYETQ1EH"
+    },
+    {
+        "Name": "Module Quang Dell SFP+ 10GbE",
+        "SKU": "YOI8AESV"
+    },
+    {
+        "Name": "Module Quang Ruijie 10G Base-SR",
+        "SKU": "B6XYW4TU"
+    },
+    {
+        "Name": "Module Quang TP-Link TL-SM311LM",
+        "SKU": "QA5ZLJ0I"
+    },
+    {
+        "Name": "Máy Chủ Dell PowerEdge R440",
+        "SKU": "BB4JXOMG"
+    },
+    {
+        "Name": "Máy Chủ HPE ProLiant DL380 Gen10",
+        "SKU": "QZO8FUJX"
+    },
+    {
+        "Name": "Máy Chủ HPE ProLiant ML110 Gen10",
+        "SKU": "0SMSLS0Q"
+    },
+    {
+        "Name": "Máy Chủ Lenovo ThinkSystem SR650",
+        "SKU": "WHAYVEMM"
+    },
+    {
+        "Name": "Máy Chủ Cisco UCS C220 M5",
+        "SKU": "FEUZQKPR"
+    },
+    {
+        "Name": "Máy Chủ Fujitsu Primergy RX2540",
+        "SKU": "JZ3R5IZO"
+    },
+    {
+        "Name": "Lưu Trữ NAS QNAP TS-453D",
+        "SKU": "WE6OOSFU"
+    },
+    {
+        "Name": "Lưu Trữ NAS Asustor Lockerstor 4",
+        "SKU": "JHDCC3FS"
+    },
+    {
+        "Name": "PC Dell OptiPlex 7090 Micro",
+        "SKU": "KZ0XEROV"
+    },
+    {
+        "Name": "PC Lenovo ThinkCentre M70q",
+        "SKU": "0A54PPNJ"
+    },
+    {
+        "Name": "PC ASUS ExpertCenter D5",
+        "SKU": "VIHSWYBI"
+    },
+    {
+        "Name": "PC Acer Veriton X",
+        "SKU": "WUF7PN3D"
+    },
+    {
+        "Name": "Bàn phím Logitech MX Keys",
+        "SKU": "YB5TN7VV"
+    },
+    {
+        "Name": "Bàn phím Dell Premier Multi-Device",
+        "SKU": "YKLTJI31"
+    },
+    {
+        "Name": "Bàn phím HP Pavilion 600",
+        "SKU": "RGRAKXSX"
+    },
+    {
+        "Name": "Bàn phím Fuhlen L500",
+        "SKU": "M8IUWYIO"
+    },
+    {
+        "Name": "Bàn phím Microsoft Sculpt Ergonomic",
+        "SKU": "256ZSHHJ"
+    },
+    {
+        "Name": "Camera Hikvision DS-2CD2143G0",
+        "SKU": "BCVU2HOO"
+    },
+    {
+        "Name": "Camera Dahua IPC-HFW1431S",
+        "SKU": "KZT4MQIZ"
+    },
+    {
+        "Name": "Camera KBVision KX-A2111N2",
+        "SKU": "CH7GPN2P"
+    },
+    {
+        "Name": "Camera Vantech V-2010",
+        "SKU": "NLF83SAU"
+    },
+    {
+        "Name": "Camera Ezviz C6N",
+        "SKU": "AD41VUZC"
+    },
+    {
+        "Name": "Combo Mạng Doanh Nghiệp Nhỏ (Dưới 50 User)",
+        "SKU": "CAAYJ0RF"
+    },
+    {
+        "Name": "Combo Mạng Doanh Nghiệp Tầm Trung (50-150 User)",
+        "SKU": "UTRZZSWC"
+    },
+    {
+        "Name": "Combo Server & Lưu Trữ Dữ Liệu An Toàn",
+        "SKU": "I7MWUBRO"
+    }
+]
